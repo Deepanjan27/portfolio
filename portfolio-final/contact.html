@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Deepanjan Paul — Open for freelance projects, full-time roles, and collaborations.">
+  <meta property="og:title" content="Contact ✦ Deepanjan Paul">
+  <meta property="og:description" content="Open for freelance projects, full-time roles, and collaborations.">
+  <meta property="og:image" content="myimage.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@CtrlAltBrew">
+  <title>Contact ✦ Deepanjan Paul</title>
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Lilita+One&family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+  <div id="cur" aria-hidden="true"></div>
+  <button id="scrollTop" aria-label="Back to top">↑</button>
+
+  <!-- ── NAV ── -->
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo">Deepanjan Paul</a>
+    <button class="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Work</a></li>
+      <li><a href="contact.html" class="active">Say Hi!</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <header class="contact-page-hero" aria-label="Contact page hero">
+    <div class="c-deco cd-1" aria-hidden="true"></div>
+    <div class="c-deco cd-2" aria-hidden="true"></div>
+    <div class="c-deco cd-3" aria-hidden="true"></div>
+    <div class="c-deco cd-4" aria-hidden="true"></div>
+    <p class="ph-eyebrow">✦ 04 / Contact</p>
+    <h1 class="ph-title">Say<span>Hello.</span></h1>
+    <p class="ph-sub">Whether you have a project in mind, a question, or just want to say hey — my inbox is always open.</p>
+  </header>
+
+  <!-- ── STATUS BAR ── -->
+  <div class="status-bar" role="status" aria-live="polite">
+    <div class="status-dot" aria-hidden="true"></div>
+    <div class="status-text">Currently available for freelance &amp; full-time roles</div>
+  </div>
+
+  <!-- ── MAIN CONTACT ── -->
+  <main class="contact-main">
+
+    <!-- Left -->
+    <div class="contact-left reveal">
+      <h2 class="cl-heading">Let's build<span>something great.</span></h2>
+      <p class="cl-body">I'm always excited to hear about interesting projects. Whether it's a startup MVP, a side project, or a big company problem — if it's worth building, let's talk.</p>
+
+      <div class="direct-links">
+        <a href="mailto:deepanjanpaul27@gmail.com" class="direct-link">
+          <span class="dl-icon">✉️</span>
+          <div><div class="dl-label">Email</div><div class="dl-val">deepanjanpaul27@gmail.com</div></div>
+          <span class="dl-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="https://github.com/Deepanjan27" target="_blank" rel="noopener" class="direct-link">
+          <span class="dl-icon">🐙</span>
+          <div><div class="dl-label">GitHub</div><div class="dl-val">@Deepanjan27</div></div>
+          <span class="dl-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="https://www.linkedin.com/in/deepanjan-paul-638798323/" target="_blank" rel="noopener" class="direct-link">
+          <span class="dl-icon">💼</span>
+          <div><div class="dl-label">LinkedIn</div><div class="dl-val">Deepanjan Paul</div></div>
+          <span class="dl-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="https://x.com/CtrlAltBrew" target="_blank" rel="noopener" class="direct-link">
+          <span class="dl-icon">🐦</span>
+          <div><div class="dl-label">Twitter / X</div><div class="dl-val">@CtrlAltBrew</div></div>
+          <span class="dl-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <div class="availability-card">
+        <div class="ac-title">✦ Availability</div>
+        <p class="ac-body">Currently open to the following:</p>
+        <div class="ac-items">
+          <div class="ac-item">Freelance projects (short &amp; long term)</div>
+          <div class="ac-item">Full-time developer roles</div>
+          <div class="ac-item">Technical consulting</div>
+          <div class="ac-item">Open source collaboration</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Form — powered by FormSubmit.co (no backend needed) -->
+    <div class="contact-right reveal">
+      <h3 class="form-heading">Send me a <span>message.</span></h3>
+
+      <form id="contactForm" novalidate>
+        <!-- FormSubmit hidden config fields -->
+        <input type="hidden" name="_subject" value="New message from portfolio!">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+        <div class="cf-group">
+          <div class="cf-row">
+            <div>
+              <label class="cf-label" for="name">Your Name *</label>
+              <input type="text" id="name" name="name" class="cf-input" placeholder="Your Name" required autocomplete="name">
+            </div>
+            <div>
+              <label class="cf-label" for="email">Your Email *</label>
+              <input type="email" id="email" name="email" class="cf-input" placeholder="your.email@example.com" required autocomplete="email">
+            </div>
+          </div>
+        </div>
+
+        <div class="cf-group">
+          <label class="cf-label" for="subject">What's this about?</label>
+          <select id="subject" name="subject" class="cf-select">
+            <option value="">— Pick one —</option>
+            <option value="freelance">Freelance Project</option>
+            <option value="fulltime">Full-time Opportunity</option>
+            <option value="consulting">Technical Consulting</option>
+            <option value="collab">Collaboration</option>
+            <option value="hello">Just saying hi 👋</option>
+          </select>
+        </div>
+
+        <div class="cf-group">
+          <label class="cf-label">Services you need (optional)</label>
+          <div class="cf-checkbox-group" id="checkboxes" role="group" aria-label="Services">
+            <label class="cf-checkbox"><input type="checkbox" name="services" value="Frontend Dev"><span>Frontend Dev</span></label>
+            <label class="cf-checkbox"><input type="checkbox" name="services" value="Backend Dev"><span>Backend Dev</span></label>
+            <label class="cf-checkbox"><input type="checkbox" name="services" value="Full Stack"><span>Full Stack</span></label>
+            <label class="cf-checkbox"><input type="checkbox" name="services" value="UI/UX"><span>UI/UX</span></label>
+            <label class="cf-checkbox"><input type="checkbox" name="services" value="Consulting"><span>Consulting</span></label>
+            <label class="cf-checkbox"><input type="checkbox" name="services" value="Other"><span>Other</span></label>
+          </div>
+        </div>
+
+        <div class="cf-group">
+          <label class="cf-label" for="message">Your Message *</label>
+          <textarea id="message" name="message" class="cf-textarea"
+            placeholder="Tell me about your project, timeline, budget — whatever's relevant. The more detail the better!"
+            required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Send It ✦</button>
+
+        <div class="success-msg" id="successMsg" role="alert" aria-live="assertive">
+          ✦ Message sent! I'll get back to you within 24–48 hrs. Talk soon!
+        </div>
+
+        <p class="form-note">// I reply to every message, usually within 24–48 hours.</p>
+      </form>
+    </div>
+
+  </main>
+
+  <!-- ── SOCIALS ── -->
+  <section class="socials-section" aria-label="Find me online">
+    <h2 class="socials-heading reveal">Find me online.</h2>
+    <div class="socials-grid">
+      <a href="https://github.com/Deepanjan27" target="_blank" rel="noopener" class="social-card reveal">
+        <span class="sc-icon">🐙</span>
+        <div class="sc-name">GitHub</div>
+        <div class="sc-handle">@Deepanjan27</div>
+      </a>
+      <a href="https://www.linkedin.com/in/deepanjan-paul-638798323/" target="_blank" rel="noopener" class="social-card reveal">
+        <span class="sc-icon">💼</span>
+        <div class="sc-name">LinkedIn</div>
+        <div class="sc-handle">Deepanjan Paul</div>
+      </a>
+      <a href="https://x.com/CtrlAltBrew" target="_blank" rel="noopener" class="social-card reveal">
+        <span class="sc-icon">🐦</span>
+        <div class="sc-name">Twitter / X</div>
+        <div class="sc-handle">@CtrlAltBrew</div>
+      </a>
+      <a href="assets/deepanjan-paul-resume.pdf" target="_blank" class="social-card reveal">
+        <span class="sc-icon">📄</span>
+        <div class="sc-name">Resume</div>
+        <div class="sc-handle">Download PDF</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── FAQ ── -->
+  <section class="faq-section" aria-label="Frequently asked questions">
+    <h2 class="section-heading reveal">Common <span>Questions.</span></h2>
+    <div class="faq-grid">
+      <div class="faq-item reveal">
+        <div class="faq-q">What's your typical response time?</div>
+        <p class="faq-a">I reply to all messages within 24–48 hours on weekdays. For urgent projects, mention it in your message and I'll prioritize accordingly.</p>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">Do you work with international clients?</div>
+        <p class="faq-a">Absolutely. I've worked with clients across multiple time zones. I'm flexible with meeting times and async communication works great for me.</p>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">What's your typical project process?</div>
+        <p class="faq-a">Discovery call → Scope &amp; proposal → Design / architecture → Build → Review &amp; iterate → Launch. I keep you in the loop at every stage.</p>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">Are you open to full-time roles?</div>
+        <p class="faq-a">Yes! I'm actively open to full-time opportunities. If you have a role that sounds like a great fit, I'd love to chat about it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TICKER ── -->
+  <div class="ticker slow" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Let's Talk</span><span class="sep">★</span>
+      <span>Build Something Great</span><span class="sep">★</span>
+      <span>Say Hello</span><span class="sep">★</span>
+      <span>Open for Projects</span><span class="sep">★</span>
+      <span>Let's Connect</span><span class="sep">★</span>
+      <span>Hire Me</span><span class="sep">★</span>
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">
+    <div class="foot-logo">Deepanjan Paul ★ 2025</div>
+    <nav class="foot-links" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Work</a>
+    </nav>
+    <div class="foot-copy">Designed &amp; built with chaos &amp; craft</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

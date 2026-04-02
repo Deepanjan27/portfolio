@@ -1,0 +1,145 @@
+/* ============================================================
+   RESET & BASE  —  deepanjan-portfolio / base.css
+   ============================================================ */
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  background: var(--white);
+  color: var(--black);
+  font-family: var(--font-mono);
+  overflow-x: hidden;
+  cursor: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── FIX: hide custom cursor on touch devices ── */
+@media (pointer: coarse) {
+  body { cursor: auto; }
+  #cur { display: none !important; }
+}
+
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, input, textarea, select { font-family: inherit; }
+ul, ol { list-style: none; }
+
+::selection { background: var(--yellow); color: var(--black); }
+:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px; }
+
+/* ── Custom Cursor ── */
+#cur {
+  position: fixed;
+  width: 20px; height: 20px;
+  background: var(--pink);
+  border: 3px solid var(--black);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: transform 0.15s ease, background 0.15s ease, border-radius 0.15s ease;
+  box-shadow: var(--shadow-sm);
+  will-change: left, top;
+  left: -40px; top: -40px; /* start off-screen so it doesn't flash at 0,0 */
+}
+
+#cur.hover {
+  transform: translate(-50%, -50%) scale(2.5);
+  background: var(--yellow);
+  border-radius: 4px;
+}
+
+/* ── Scroll Reveal ── */
+.reveal { opacity: 0; transform: translateY(32px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal.up { opacity: 1; transform: none; }
+
+/* ── Section utilities ── */
+.section-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  background: var(--black);
+  color: var(--white);
+  display: inline-block;
+  padding: 6px 16px;
+  margin-bottom: 28px;
+  border: var(--border-thin);
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 6vw, 80px);
+  color: var(--black);
+  line-height: 0.95;
+}
+
+.section-heading span {
+  color: transparent;
+  -webkit-text-stroke: 3px var(--black);
+}
+
+.section-sub {
+  font-size: 12px;
+  color: rgba(0,0,0,0.5);
+  letter-spacing: 2px;
+  margin-bottom: 56px;
+}
+
+/* ── Scroll-to-top button ── */
+#scrollTop {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  width: 48px; height: 48px;
+  background: var(--black);
+  color: var(--yellow);
+  border: 3px solid var(--black);
+  box-shadow: 4px 4px 0 var(--pink);
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: none;
+  z-index: 400;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+  font-family: var(--font-mono);
+}
+
+#scrollTop.visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+#scrollTop:hover {
+  background: var(--pink);
+  border-color: var(--pink);
+  box-shadow: 6px 6px 0 var(--black);
+}
+
+@media (pointer: coarse) { #scrollTop { cursor: pointer; } }
+
+/* ── Form field error state ── */
+.cf-input.error,
+.cf-textarea.error {
+  border-color: #FF4444;
+  box-shadow: 4px 4px 0 #FF4444;
+  background: #fff5f5;
+}
+
+.cf-error-msg {
+  font-size: 10px;
+  color: #FF4444;
+  letter-spacing: 1px;
+  margin-top: 5px;
+  display: none;
+}
+
+.cf-error-msg.show { display: block; }

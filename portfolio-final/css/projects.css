@@ -1,0 +1,312 @@
+/* ============================================================
+   PROJECTS PAGE STYLES
+   deepanjan-portfolio / projects.css
+   ============================================================ */
+
+/* ── PAGE HERO ── */
+.projects-page-hero {
+  margin-top: var(--nav-height);
+  background: var(--black);
+  border-bottom: 5px solid var(--yellow);
+  padding: 80px var(--space-lg) 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+.projects-page-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 230, 0, 0.05) 0, rgba(255, 230, 0, 0.05) 1px,
+    transparent 1px, transparent 18px
+  );
+  pointer-events: none;
+}
+
+.projects-page-hero .ph-eyebrow { color: var(--pink); }
+.projects-page-hero .ph-title {
+  font-size: clamp(64px, 11vw, 140px);
+  color: var(--yellow);
+  text-shadow: 6px 6px 0 var(--pink);
+}
+
+.projects-page-hero .ph-title span {
+  color: transparent;
+  -webkit-text-stroke: 3px var(--yellow);
+  text-shadow: none;
+}
+
+.projects-page-hero .ph-sub {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* Deco shapes for projects hero */
+.p-deco { position: absolute; pointer-events: none; }
+.pd-1 { top: 30px; right: 120px; width: 80px; height: 80px; border-radius: 50%; border: 4px solid var(--pink); animation: float-1 4s ease-in-out infinite; }
+.pd-2 { top: 80px; right: 60px; width: 40px; height: 40px; background: var(--cyan); border: var(--border-thin); transform: rotate(30deg); animation: float-1 5s ease-in-out infinite reverse; }
+.pd-3 { bottom: 30px; right: 280px; width: 60px; height: 60px; border: var(--border-thin); border-color: var(--yellow); clip-path: polygon(50% 0%, 0% 100%, 100% 100%); animation: float-1 3.5s ease-in-out infinite; }
+.pd-4 { bottom: 20px; right: 100px; width: 50px; height: 50px; border-radius: 50%; background: var(--purple); opacity: 0.5; animation: float-1 6s ease-in-out infinite reverse; }
+
+/* ── FILTER BAR ── */
+.filter-bar {
+  background: var(--white);
+  border-bottom: var(--border-thick);
+  padding: 20px var(--space-lg);
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  position: sticky;
+  top: var(--nav-height);
+  z-index: 200;
+}
+
+.filter-label {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgba(0, 0, 0, 0.4);
+  margin-right: 6px;
+}
+
+.filter-btn {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 7px 18px;
+  border: var(--border-thin);
+  background: var(--white);
+  color: var(--black);
+  cursor: none;
+  transition: var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--black);
+  color: var(--yellow);
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-pink-sm);
+}
+
+/* ── PROJECTS SECTION ── */
+.projects-section {
+  padding: 60px var(--space-lg) var(--space-xl);
+}
+
+.proj-count {
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: rgba(0, 0, 0, 0.35);
+  margin-bottom: 40px;
+}
+
+.projects-masonry {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+/* ── PROJECT CARDS ── */
+.pcard {
+  border: var(--border-thick);
+  background: var(--white);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: none;
+}
+
+.pcard:hover {
+  transform: translate(-5px, -5px);
+  box-shadow: 9px 9px 0 var(--black);
+}
+
+.pcard.featured {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+}
+
+/* Card Visual */
+.pcard-visual {
+  height: 220px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: var(--border-thick);
+}
+
+.pcard.featured .pcard-visual {
+  height: 100%;
+  min-height: 320px;
+  border-bottom: none;
+  border-right: var(--border-thick);
+}
+
+/* Visual colour themes */
+.vis-1 { background: var(--yellow); }
+.vis-2 { background: var(--cyan); }
+.vis-3 { background: var(--pink); }
+.vis-4 { background: var(--purple); }
+.vis-5 { background: var(--green); }
+.vis-6 { background: var(--orange); }
+
+.vis-pattern {
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(0, 0, 0, 0.06) 0, rgba(0, 0, 0, 0.06) 1px,
+    transparent 1px, transparent 16px
+  );
+}
+
+.vis-label {
+  font-family: var(--font-display);
+  font-size: 72px;
+  color: rgba(0, 0, 0, 0.12);
+  position: relative;
+  z-index: 1;
+  letter-spacing: -2px;
+}
+
+.vis-shape {
+  position: absolute;
+  border: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.vs-circle {
+  border-radius: 50%;
+  width: 80px; height: 80px;
+  top: 20px; right: 20px;
+  animation: float-slow 4s ease-in-out infinite;
+}
+
+.vs-square {
+  width: 50px; height: 50px;
+  bottom: 20px; left: 20px;
+  transform: rotate(25deg);
+  animation: float-slow 5s ease-in-out infinite reverse;
+}
+
+/* Card Badge */
+.pcard-badge {
+  position: absolute;
+  top: 16px; left: 16px;
+  background: var(--black);
+  color: var(--yellow);
+  font-size: 9px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  z-index: 2;
+  font-family: var(--font-heading);
+}
+
+/* Card Body */
+.pcard-body {
+  padding: 32px;
+}
+
+.pcard.featured .pcard-body {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.pcard-num {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: var(--pink);
+  margin-bottom: 10px;
+}
+
+.pcard-title {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 3vw, 34px);
+  line-height: 1.05;
+  color: var(--black);
+  margin-bottom: 14px;
+}
+
+.pcard-desc {
+  font-size: 12px;
+  line-height: 1.85;
+  color: rgba(0, 0, 0, 0.55);
+  margin-bottom: 22px;
+}
+
+.pcard-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.pcard-tag {
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 4px 11px;
+  border: 2px solid var(--black);
+  color: var(--black);
+}
+
+.pcard-links {
+  display: flex;
+  gap: 10px;
+}
+
+.pcard-link {
+  font-family: var(--font-heading);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 9px 18px;
+  border: var(--border-thin);
+  text-decoration: none;
+  transition: var(--transition-fast);
+  cursor: none;
+}
+
+.pcard-link.primary {
+  background: var(--black);
+  color: var(--yellow);
+  box-shadow: var(--shadow-pink-sm);
+}
+
+.pcard-link.primary:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-pink-md);
+}
+
+.pcard-link.secondary {
+  background: var(--white);
+  color: var(--black);
+  box-shadow: var(--shadow-sm);
+}
+
+.pcard-link.secondary:hover {
+  background: var(--cyan);
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .projects-page-hero { padding: 60px 24px 48px; }
+  .filter-bar { padding: 16px 24px; }
+  .projects-section { padding: 40px 24px 80px; }
+  .projects-masonry { grid-template-columns: 1fr; }
+  .pcard.featured { grid-column: span 1; grid-template-columns: 1fr; }
+  .pcard.featured .pcard-visual { height: 200px; border-right: none; border-bottom: var(--border-thick); }
+}

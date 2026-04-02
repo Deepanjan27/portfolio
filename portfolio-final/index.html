@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Deepanjan Paul — Full-Stack Developer & Creator. Building fast, creative, and beautiful web applications.">
+
+  <!-- ── Open Graph / Social Sharing ── -->
+  <meta property="og:title" content="Deepanjan Paul ✦ Portfolio">
+  <meta property="og:description" content="Full-Stack Developer & Creator — building fast, creative, and beautiful web applications.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://deepanjanpaul.dev/">
+  <meta property="og:image" content="myimage.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@CtrlAltBrew">
+  <meta name="twitter:title" content="Deepanjan Paul ✦ Portfolio">
+  <meta name="twitter:description" content="Full-Stack Developer & Creator.">
+  <meta name="twitter:image" content="myimage.png">
+
+  <title>Deepanjan Paul ✦ Portfolio</title>
+
+  <!-- Favicon (add a real .ico / .png to assets/) -->
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Lilita+One&family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  <div id="cur" aria-hidden="true"></div>
+  <button id="scrollTop" aria-label="Back to top">↑</button>
+
+  <!-- ── NAV ── -->
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo" aria-label="Deepanjan Paul — Home">Deepanjan Paul</a>
+    <button class="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" role="list">
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Work</a></li>
+      <li><a href="contact.html">Say Hi!</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero" aria-label="Hero section">
+    <div class="hero-stripe" aria-hidden="true"></div>
+    <div class="hero-shape hs-circle-cyan"    aria-hidden="true"></div>
+    <div class="hero-shape hs-diamond-pink"   aria-hidden="true"></div>
+    <div class="hero-shape hs-triangle-purple" aria-hidden="true"></div>
+    <div class="hero-shape hs-circle-green"   aria-hidden="true"></div>
+    <div class="hero-shape hs-square-orange"  aria-hidden="true"></div>
+
+    <div class="hero-left">
+      <div class="hero-tag">✦ Available for hire ✦</div>
+      <h1 class="hero-name">
+        <span class="stroke">Deepanjan</span>
+        <span class="solid">Paul.</span>
+      </h1>
+      <div class="hero-role" role="text">
+        Developer &amp; Creator<span class="cursor" aria-hidden="true">_</span>
+      </div>
+      <p class="hero-desc">
+        I build digital things that people actually want to use — fast,
+        creative, and full of personality. Based everywhere, building anything.
+      </p>
+      <div class="hero-btns">
+        <a href="projects.html" class="btn btn-primary">See My Work ↓</a>
+        <a href="contact.html"  class="btn btn-secondary">Let's Talk →</a>
+      </div>
+    </div>
+
+    <div class="hero-card" aria-label="Quick stats">
+      <div class="card-deco" aria-hidden="true">✦</div>
+      <div class="card-label">// Quick stats</div>
+      <div class="card-stats">
+        <div class="card-stat"><div class="cs-num">1+</div><div class="cs-label">Years of Experience</div></div>
+        <div class="card-stat"><div class="cs-num">5+</div><div class="cs-label">Projects Shipped</div></div>
+        <div class="card-stat"><div class="cs-num">∞</div><div class="cs-label">Creative Ideas</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TICKER 1: Tech stack ── (JS doubles content for seamless loop) -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>HTML</span><span class="sep">★</span>
+      <span>CSS</span><span class="sep">★</span>
+      <span>JavaScript</span><span class="sep">★</span>
+      <span>React.js</span><span class="sep">★</span>
+      <span>Next.js</span><span class="sep">★</span>
+      <span>Python</span><span class="sep">★</span>
+      <span>Node.js</span><span class="sep">★</span>
+      <span>PHP</span><span class="sep">★</span>
+      <span>MongoDB</span><span class="sep">★</span>
+      <span>SQL</span><span class="sep">★</span>
+      <span>Cursor</span><span class="sep">★</span>
+      <span>Claude</span><span class="sep">★</span>
+      <span>Perplexity</span><span class="sep">★</span>
+    </div>
+  </div>
+
+  <!-- ── ABOUT PREVIEW ── -->
+  <section id="about-preview" aria-label="About preview">
+    <div class="section-eyebrow">01 / About Me</div>
+    <div class="about-grid">
+      <div>
+        <h2 class="about-big-text reveal">
+          Building stuff<br>that's <mark>actually</mark><br>pretty great.
+        </h2>
+        <p class="about-body reveal">
+          I'm Deepanjan Paul — a developer with a passion for building
+          experiences that stand out. I blend technical precision with
+          problem-solving thinking, obsessing over every detail from
+          architecture to pixel.<br><br>
+          When I'm not shipping code, I'm exploring what's next — AI, design
+          systems, and the weird beautiful edges of the web.
+        </p>
+        <a href="about.html" class="btn btn-primary reveal" style="margin-top:28px">
+          More About Me →
+        </a>
+      </div>
+      <div class="about-right">
+        <div class="fact-card reveal">
+          <div class="fc-label">Currently</div>
+          <div class="fc-val">Open to new opportunities &amp; exciting projects</div>
+        </div>
+        <div class="fact-card reveal">
+          <div class="fc-label">Specialty</div>
+          <div class="fc-val">Full-stack development with a problem-solving brain</div>
+        </div>
+        <div class="fact-card reveal">
+          <div class="fc-label">Based In</div>
+          <div class="fc-val">India · Working globally ✈️</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS PREVIEW ── -->
+  <section id="skills-preview" aria-label="Skills">
+    <div class="skills-title-wrap reveal">
+      <div class="skills-big">02</div>
+      <div class="skills-sub-title">What I Know</div>
+    </div>
+    <div class="skills-grid">
+      <div class="sk-card reveal">
+        <span class="sk-icon">🖥️</span>
+        <div class="sk-name">Frontend</div>
+        <div class="sk-chips">
+          <span class="sk-chip">HTML</span>
+          <span class="sk-chip">CSS</span>
+          <span class="sk-chip">JavaScript</span>
+          <span class="sk-chip">React.js</span>
+          <span class="sk-chip">Next.js</span>
+        </div>
+      </div>
+      <div class="sk-card reveal">
+        <span class="sk-icon">⚙️</span>
+        <div class="sk-name">Backend</div>
+        <div class="sk-chips">
+          <span class="sk-chip">Python</span>
+          <span class="sk-chip">Node.js</span>
+          <span class="sk-chip">PHP</span>
+          <span class="sk-chip">MongoDB</span>
+          <span class="sk-chip">SQL</span>
+        </div>
+      </div>
+      <div class="sk-card reveal">
+        <span class="sk-icon">✨</span>
+        <div class="sk-name">Vibe-Coding Tools</div>
+        <div class="sk-chips">
+          <span class="sk-chip">Cursor</span>
+          <span class="sk-chip">Claude</span>
+          <span class="sk-chip">Perplexity</span>
+          <span class="sk-chip">ChatGPT</span>
+          <span class="sk-chip">Antigravity</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS PREVIEW ── -->
+  <section id="projects-preview" aria-label="Selected projects">
+    <div class="projects-big reveal">Selected<br>Work.</div>
+    <div class="projects-grid">
+      <div class="proj-card reveal">
+        <div>
+          <div class="proj-num">PROJECT 001 — FEATURED</div>
+          <div class="proj-title">CouncelMate</div>
+          <p class="proj-desc">CounselMate is an automated allocation engine built to solve the "Preferred Seat" problem in higher education. Using a custom-built matching algorithm in PHP, the system processes thousands of student preferences against college cut-off marks and seat quotas...</p>
+          <div class="proj-stack">
+            <span class="proj-tag">HTML</span>
+            <span class="proj-tag">CSS</span>
+            <span class="proj-tag">JavaScript</span>
+            <span class="proj-tag">PHP</span>
+            <span class="proj-tag">MySQL</span>
+          </div>
+        </div>
+        <div class="proj-visual">
+          <div class="pvs pvs-1"></div>
+          <div class="pvs pvs-2"></div>
+          <div class="pvs pvs-3"></div>
+          <div class="proj-visual-label">Full-stack</div>
+        </div>
+      </div>
+      <div class="proj-card reveal">
+        <div class="proj-num">PROJECT 002</div>
+        <div class="proj-title">SyncScript</div>
+        <p class="proj-desc">SyncScript is a real-time synchronization tool designed to keep multiple devices in sync with the latest changes. Built with a modern frontend and a robust backend, it ensures seamless data consistency across all platforms.</p>
+        <div class="proj-stack">
+          <span class="proj-tag">React.js</span>
+          <span class="proj-tag">Node.js</span>
+          <span class="proj-tag">Socket.io</span>
+          <span class="proj-tag">MongoDB</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-num">PROJECT 003</div>
+        <div class="proj-title">PureThread</div>
+        <p class="proj-desc">Developed a high-performance e-commerce engine. I used Next.js for a lightning-fast frontend (SSR) and paired it with a Node/Express backend. The inventory is managed through a flexible MongoDB schema...</p>
+        <div class="proj-stack">
+          <span class="proj-tag">React</span>
+          <span class="proj-tag">Tailwind CSS</span>
+          <span class="proj-tag">Node.js</span>
+          <span class="proj-tag">Express.js</span>
+          <span class="proj-tag">MongoDB</span>
+        </div>
+      </div>
+      <div class="proj-card reveal">
+        <div class="proj-num">PROJECT 004</div>
+        <div class="proj-title">ArcTracker</div>
+        <p class="proj-desc">ArcTracker is a comprehensive asset tracking solution designed for managing and monitoring equipment across multiple locations.</p>
+        <div class="proj-stack">
+          <span class="proj-tag">React.js</span>
+          <span class="proj-tag">Charts.js</span>
+          <span class="proj-tag">JavaScript</span>
+          <span class="proj-tag">Python</span>
+          <span class="proj-tag">MySQL</span>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:48px;position:relative;z-index:1;">
+      <a href="projects.html" class="btn btn-primary reveal">View All Projects →</a>
+    </div>
+  </section>
+
+
+  <!-- ── TICKER 2: Hire me ── -->
+  <div class="ticker slow" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Open to Work</span><span class="sep">★</span>
+      <span>Let's Build</span><span class="sep">★</span>
+      <span>Say Hello</span><span class="sep">★</span>
+      <span>Available Now</span><span class="sep">★</span>
+      <span>Hire Me</span><span class="sep">★</span>
+      <span>Let's Connect</span><span class="sep">★</span>
+    </div>
+  </div>
+
+  <!-- ── CONTACT PREVIEW ── -->
+  <section id="contact-preview" aria-label="Contact">
+    <div class="contact-grid">
+      <div>
+        <div class="section-eyebrow reveal">04 / Let's Connect</div>
+        <h2 class="contact-big reveal">Got an<span>Idea?</span></h2>
+        <p class="contact-tagline reveal">
+          Open to collaborations, freelance gigs, and full-time roles.
+          If it's worth building, let's build it together.
+        </p>
+        <a href="mailto:deepanjanpaul27@gmail.com" class="contact-email reveal">
+          ✉ deepanjanpaul27@gmail.com
+        </a>
+      </div>
+      <div class="contact-links-grid reveal">
+        <a href="https://github.com/Deepanjan27" target="_blank" rel="noopener" class="social-btn">
+          <span class="sb-icon">🐙</span>
+          <div><div class="sb-name">GitHub</div><div class="sb-handle">@Deepanjan27</div></div>
+        </a>
+        <a href="https://www.linkedin.com/in/deepanjan-paul-638798323/" target="_blank" rel="noopener" class="social-btn">
+          <span class="sb-icon">💼</span>
+          <div><div class="sb-name">LinkedIn</div><div class="sb-handle">Deepanjan Paul</div></div>
+        </a>
+        <a href="https://x.com/CtrlAltBrew" target="_blank" rel="noopener" class="social-btn">
+          <span class="sb-icon">🐦</span>
+          <div><div class="sb-name">Twitter / X</div><div class="sb-handle">@CtrlAltBrew</div></div>
+        </a>
+        <a href="assets/deepanjan-paul-resume.pdf" target="_blank" class="social-btn">
+          <span class="sb-icon">📄</span>
+          <div><div class="sb-name">Resume</div><div class="sb-handle">Download PDF</div></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">
+    <div class="foot-logo">Deepanjan Paul ★ 2025</div>
+    <nav class="foot-links" aria-label="Footer navigation">
+      <a href="about.html">About</a>
+      <a href="projects.html">Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="foot-copy">Designed &amp; built with chaos &amp; craft</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

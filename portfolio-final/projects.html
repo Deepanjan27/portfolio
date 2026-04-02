@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Deepanjan Paul — A curated collection of full-stack, AI, and frontend work.">
+  <meta property="og:title" content="Projects ✦ Deepanjan Paul">
+  <meta property="og:description" content="A curated collection of projects — from AI-powered platforms to slick storefronts.">
+  <meta property="og:image" content="myimage.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@CtrlAltBrew">
+  <title>Projects ✦ Deepanjan Paul</title>
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Lilita+One&family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/projects.css">
+</head>
+<body>
+
+  <div id="cur" aria-hidden="true"></div>
+  <button id="scrollTop" aria-label="Back to top">↑</button>
+
+  <!-- ── NAV ── -->
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo">Deepanjan Paul</a>
+    <button class="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html" class="active">Work</a></li>
+      <li><a href="contact.html">Say Hi!</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <header class="projects-page-hero" aria-label="Projects page hero">
+    <div class="p-deco pd-1" aria-hidden="true"></div>
+    <div class="p-deco pd-2" aria-hidden="true"></div>
+    <div class="p-deco pd-3" aria-hidden="true"></div>
+    <div class="p-deco pd-4" aria-hidden="true"></div>
+    <p class="ph-eyebrow">✦ 03 / Selected Work</p>
+    <h1 class="ph-title">Things I've<br><span>Built.</span></h1>
+    <p class="ph-sub">A curated collection of projects — from AI-powered platforms to slick storefronts. Each one built with craft, care, and a little chaos.</p>
+  </header>
+
+  <!-- ── FILTER BAR ── -->
+  <div class="filter-bar" role="toolbar" aria-label="Filter projects">
+  <span class="filter-label">Filter:</span>
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+  <button class="filter-btn" data-filter="collab">Collab Tool</button>
+  <button class="filter-btn" data-filter="e-store">E-store</button>
+  <button class="filter-btn" data-filter="utility">Utility</button>
+</div>
+
+<main class="projects-section">
+  <p class="proj-count reveal">// Showing 4 projects</p>
+
+  <div class="projects-masonry">
+
+    <article class="pcard featured reveal" data-cat="fullstack">
+      <div class="pcard-visual vis-1">
+        <div class="vis-pattern"></div>
+        <div class="vis-shape vs-circle"></div>
+        <div class="vis-shape vs-square"></div>
+        <div class="vis-label">Full-stack</div>
+        <div class="pcard-badge">★ Featured</div>
+      </div>
+      <div class="pcard-body">
+        <div class="pcard-num">PROJECT 001</div>
+        <h2 class="pcard-title">CouncelMate</h2>
+        <p class="pcard-desc">CounselMate is an automated allocation engine built to solve the "Preferred Seat" problem in higher education. Using a custom-built matching algorithm in PHP, the system processes thousands of student preferences against college cut-off marks and seat quotas...</p>
+        <div class="pcard-stack">
+          <span class="pcard-tag">HTML</span>
+          <span class="pcard-tag">CSS</span>
+          <span class="pcard-tag">JavaScript</span>
+          <span class="pcard-tag">PHP</span>
+          <span class="pcard-tag">MySQL</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="pcard featured reveal" data-cat="collab">
+      <div class="pcard-body">
+        <div class="pcard-num">PROJECT 002</div>
+        <h2 class="pcard-title">SyncScript</h2>
+        <p class="pcard-desc">SyncScript is a real-time synchronization tool designed to keep multiple devices in sync with the latest changes. Built with a modern frontend and a robust backend, it ensures seamless data consistency across all platforms.</p>
+        <div class="pcard-stack">
+          <span class="pcard-tag">React.js</span>
+          <span class="pcard-tag">Node.js</span>
+          <span class="pcard-tag">Socket.io</span>
+          <span class="pcard-tag">MongoDB</span>
+        </div>
+      </div>
+      <div class="pcard-visual vis-2">
+        <div class="vis-pattern"></div>
+        <div class="vis-shape vs-circle"></div>
+        <div class="vis-shape vs-square"></div>
+        <div class="vis-label">The Collab Tool</div>
+      </div>
+    </article>
+
+    <article class="pcard featured reveal" data-cat="e-store">
+      <div class="pcard-visual vis-3">
+        <div class="vis-pattern"></div>
+        <div class="vis-shape vs-circle"></div>
+        <div class="vis-shape vs-square"></div>
+        <div class="vis-label">E-Store</div>
+      </div>
+      <div class="pcard-body">
+        <div class="pcard-num">PROJECT 003</div>
+        <h2 class="pcard-title">PureThread</h2>
+        <p class="pcard-desc">Developed a high-performance e-commerce engine. I used Next.js for a lightning-fast frontend (SSR) and paired it with a Node/Express backend. The inventory is managed through a flexible MongoDB schema...</p>
+        <div class="pcard-stack">
+          <span class="pcard-tag">React</span>
+          <span class="pcard-tag">Tailwind CSS</span>
+          <span class="pcard-tag">Node.js</span>
+          <span class="pcard-tag">Express.js</span>
+          <span class="pcard-tag">MongoDB</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="pcard featured reveal" data-cat="utility">
+      <div class="pcard-body">
+        <div class="pcard-num">PROJECT 004</div>
+        <h2 class="pcard-title">ArcTracker</h2>
+        <p class="pcard-desc">ArcTracker is a comprehensive asset tracking solution designed for managing and monitoring equipment across multiple locations. Built with a modern frontend and a robust backend...</p>
+        <div class="pcard-stack">
+          <span class="pcard-tag">React.js</span>
+          <span class="pcard-tag">Charts.js</span>
+          <span class="pcard-tag">Javascript</span>
+          <span class="pcard-tag">Python</span>
+          <span class="pcard-tag">MySQL</span>
+        </div>
+      </div>
+      <div class="pcard-visual vis-4">
+        <div class="vis-pattern"></div>
+        <div class="vis-shape vs-circle"></div>
+        <div class="vis-shape vs-square"></div>
+        <div class="vis-label">Utility</div>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+  <!-- ── TICKER ── -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>HTML</span><span class="sep">★</span>
+      <span>CSS</span><span class="sep">★</span>
+      <span>JavaScript</span><span class="sep">★</span>
+      <span>React.js</span><span class="sep">★</span>
+      <span>Next.js</span><span class="sep">★</span>
+      <span>Python</span><span class="sep">★</span>
+      <span>Node.js</span><span class="sep">★</span>
+      <span>PHP</span><span class="sep">★</span>
+      <span>MongoDB</span><span class="sep">★</span>
+      <span>SQL</span><span class="sep">★</span>
+    </div>
+  </div>
+
+  <!-- ── CTA ── -->
+  <div class="cta-band">
+    <div class="cta-band-title">Like what<br>you <span>see?</span></div>
+    <a href="contact.html" class="btn btn-primary">Let's Build Something ✦</a>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">
+    <div class="foot-logo">Deepanjan Paul ★ 2025</div>
+    <nav class="foot-links" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="foot-copy">Designed &amp; built with chaos &amp; craft</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+/* ============================================================
+   VARIABLES & DESIGN TOKENS
+   deepanjan-portfolio / variables.css
+   ============================================================ */
+
+:root {
+  /* ── Brand Colors ── */
+  --yellow:  #FFE600;
+  --pink:    #FF3CAC;
+  --cyan:    #00D4FF;
+  --green:   #00FF88;
+  --orange:  #FF6B00;
+  --purple:  #7B2FFF;
+  --black:   #111111;
+  --white:   #FAFAFA;
+
+  /* ── Semantic Aliases ── */
+  --color-bg:        var(--white);
+  --color-text:      var(--black);
+  --color-accent:    var(--yellow);
+  --color-highlight: var(--pink);
+
+  /* ── Typography ── */
+  --font-display: 'Lilita One', cursive;
+  --font-heading: 'Archivo Black', sans-serif;
+  --font-mono:    'Space Mono', monospace;
+  --font-deco:    'Righteous', cursive;
+
+  /* ── Spacing Scale ── */
+  --space-xs:   8px;
+  --space-sm:   16px;
+  --space-md:   24px;
+  --space-lg:   48px;
+  --space-xl:   80px;
+  --space-2xl:  120px;
+
+  /* ── Border ── */
+  --border-thin:   3px solid var(--black);
+  --border-thick:  4px solid var(--black);
+  --border-hero:   5px solid var(--black);
+
+  /* ── Shadows (neobrutalist offset) ── */
+  --shadow-sm:   3px 3px 0 var(--black);
+  --shadow-md:   5px 5px 0 var(--black);
+  --shadow-lg:   7px 7px 0 var(--black);
+  --shadow-xl:   10px 10px 0 var(--black);
+  --shadow-pink-sm: 3px 3px 0 var(--pink);
+  --shadow-pink-md: 5px 5px 0 var(--pink);
+  --shadow-pink-lg: 6px 6px 0 var(--pink);
+  --shadow-pink-xl: 9px 9px 0 var(--pink);
+
+  /* ── Nav Height ── */
+  --nav-height: 68px;
+
+  /* ── Transition ── */
+  --transition-fast: all 0.15s ease;
+  --transition-base: all 0.2s ease;
+}
